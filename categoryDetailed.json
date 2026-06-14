@@ -1,0 +1,9 @@
+{
+  "handicraft": {
+    "stone": ["stone 1", "stone 2", "stone 3"],
+    "wood": ["wood 1", "wood 2", "wood 3"],
+    "metal": ["metal 1", "metal 2", "metal 3"],
+    "clay": ["clay 1", "clay 2", "clay 3"],
+    "glass": ["glass 1", "glass 2", "glass 3"]
+  }
+}

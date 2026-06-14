@@ -1,0 +1,16 @@
+{
+  "handicraft": [
+    "stone",
+    "wood",
+    "metal",
+    "clay",
+    "glass"
+  ],
+  "Cloth Material": [
+    "cotton",
+    "silk",
+    "wool",
+    "leather",
+    "synthetic"
+  ]
+}

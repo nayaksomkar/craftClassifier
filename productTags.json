@@ -1,0 +1,15 @@
+{
+    "products": [
+      {
+        "product_id": 1,
+        "name": "Handwoven Cotton Saree",
+        "tags": ["Clothes", "Cotton", "Handloom"]
+      },
+      {
+        "product_id": 2,
+        "name": "Brass Metal Pot",
+        "tags": ["Handicrafts", "Metal Crafts", "Home Decor"]
+      }
+    ]
+  }
+  

@@ -1,0 +1,32 @@
+# Project configuration for Craft Classifier
+
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+# Basic info
+name = "craftClassifier"
+version = "1.0.0"
+description = "ML tool for product categorization and tagging"
+
+# Python version requirement
+requires-python = ">=3.7"
+
+# License
+license = {text = "MIT"}
+
+# Required packages
+dependencies = [
+    "scikit-learn>=1.3.2",
+    "numpy>=1.24.3",
+    "pandas>=2.0.3",
+]
+
+# Code formatting settings
+[tool.black]
+line-length = 88  # Max line length for code formatting
+
+# Test configuration
+[tool.pytest.ini_options]
+testpaths = ["tests"]  # Where to find tests
