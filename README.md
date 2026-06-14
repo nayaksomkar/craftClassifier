@@ -86,6 +86,3 @@ All in `requirements.txt`:
 - pandas (data)
 
 ---
-
-**Created**: 2026  
-**License**: MIT
